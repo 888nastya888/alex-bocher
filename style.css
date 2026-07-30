@@ -1,0 +1,121 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Heebo',sans-serif;
+    background:#eef8ff;
+    color:#333;
+    padding:20px;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:25px;
+    position:relative;
+}
+
+.settings{
+    position:absolute;
+    left:0;
+    top:0;
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:50%;
+    background:white;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+    font-size:22px;
+}
+
+.logo{
+    font-size:56px;
+}
+
+.header h1{
+    font-size:38px;
+    color:#2f80ed;
+    margin-top:10px;
+}
+
+.header p{
+    color:#666;
+    margin-top:8px;
+    font-size:18px;
+    line-height:1.5;
+}
+
+.foods{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin-bottom:25px;
+}
+
+.food-card{
+    background:white;
+    border-radius:22px;
+    padding:12px;
+    text-align:center;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    cursor:grab;
+    transition:.25s;
+}
+
+.food-card:hover{
+    transform:translateY(-4px);
+}
+
+.food-card img{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+    margin-bottom:10px;
+}
+
+.food-card span{
+    display:block;
+    font-size:17px;
+    font-weight:700;
+}
+
+.boxes{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    margin-top:20px;
+}
+
+.box{
+    background:white;
+    border-radius:22px;
+    padding:15px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.box h2{
+    text-align:center;
+    margin-bottom:12px;
+    color:#444;
+}
+
+.dropzone{
+    min-height:230px;
+    border:3px dashed #79b8ff;
+    border-radius:18px;
+    padding:10px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+.dropzone.hover{
+    background:#eaf5ff;
+    border-color:#2f80ed;
+}
+
+#done{
+    width:100%;
+    margin-top:25px
